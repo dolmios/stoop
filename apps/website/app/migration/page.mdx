@@ -4,9 +4,10 @@
 
 ## Why Migrate?
 
-Stoop is designed as a modern, actively maintained replacement for Stitches with key improvements:
+**Stoop is retired and no longer maintained.** For a new migration, use a build-time library such as [Vanilla Extract](https://vanilla-extract.style). This guide is kept for reference.
 
-- **Active maintenance** - Stitches is no longer maintained (as of June 2023)
+Stoop was designed as a replacement for Stitches, with these differences:
+
 - **CSS variables** - Instant theme switching without recompiling CSS
 - **Built-in multi-theme support** - Provider component and `useTheme()` hook included
 - **Full Next.js App Router support** - React 18 Server Components compatibility
@@ -45,7 +46,7 @@ Stoop is designed as a modern, actively maintained replacement for Stitches with
 
 **Stitches:** Supports compound variants (combining multiple variant conditions).
 
-**Stoop:** Does not currently support compound variants (planned for future release). Variants work independently, which is sufficient for most use cases. Achieve similar results using conditional `css` props or wrapper components.
+**Stoop:** Does not support compound variants. Variants work independently, which is sufficient for most use cases. Achieve similar results using conditional `css` props or wrapper components.
 
 ### Utility Functions
 
@@ -176,7 +177,7 @@ const Button = styled('button', {
 
 ### Step 4: Handle Compound Variants
 
-Stoop does not currently support compound variants (planned for future release). Most projects don't use compound variants, and regular variants are usually sufficient. If you use compound variants, refactor them using one of these approaches:
+Stoop does not support compound variants. Most projects don't use compound variants, and regular variants are usually sufficient. If you use compound variants, refactor them using one of these approaches:
 
 **Before (Stitches):**
 ```typescript
@@ -414,10 +415,11 @@ These features work identically:
 
 ## Breaking Changes Summary
 
-1. **Compound Variants** - Not currently supported (planned for future) - use conditional logic or `css` prop (most projects don't need compound variants)
-2. **Theme Configuration** - Add `themes` object for multi-theme support (optional but recommended)
-3. **getCssText()** - No longer accepts theme parameter - includes all themes (simpler API)
-4. **Multi-theme** - Requires Provider wrapper (but much easier to use than manual theme management)
+1. **Default Variants** - `defaultVariants` is not supported and is silently ignored; set defaults in a wrapper component
+2. **Compound Variants** - Not supported - use conditional logic or `css` prop (most projects don't need compound variants)
+3. **Theme Configuration** - Add `themes` object for multi-theme support (optional but recommended)
+4. **getCssText()** - No longer accepts theme parameter - includes all themes (simpler API)
+5. **Multi-theme** - Requires Provider wrapper (but much easier to use than manual theme management)
 
 ## Troubleshooting
 

@@ -1,5 +1,7 @@
 # stoop-ui
 
+> **Retired.** 0.1.12 is the final release and is no longer maintained. See the [repository README](https://github.com/dolmios/stoop#readme).
+
 UI component library built with stoop. A collection of accessible, customizable React components.
 
 ## Installation

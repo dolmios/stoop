@@ -7,7 +7,7 @@ export function styled<
 >(element: E, baseStyles?: BaseStyles, variants?: Variants): any {
   throw new Error(
     "[stoop-swc] styled() must be compiled by the SWC plugin.\n\n" +
-      "Setup: https://stoop.dev/setup\n\n" +
+      "Setup: https://github.com/dolmios/stoop/tree/main/packages/stoop-swc\n\n" +
       "For dynamic styles, use variants:\n" +
       "  styled('button', { base }, { variant: { ... } })\n\n" +
       "Not: <Button css={{ dynamic }} />",

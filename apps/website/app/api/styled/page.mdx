@@ -127,4 +127,4 @@ const Card = styled("div", {
 });
 ```
 
-The selector is based on the component's base styles hash, making it stable across renders even if variants or CSS props change.
+**Known issue:** `.selector` does not work in 0.6.3. The class it targets is never added to the rendered element. Pass an explicit `className` and target that instead.

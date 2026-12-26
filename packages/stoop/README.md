@@ -1,5 +1,7 @@
 # stoop
 
+> **Retired.** 0.6.3 is the final release and is no longer maintained. See the [repository README](https://github.com/dolmios/stoop#readme) for background and known issues. For new work, use [Vanilla Extract](https://vanilla-extract.style).
+
 A lightweight, type-safe CSS-in-JS library for React with theme support, variants, and SSR capabilities.
 
 ## Installation
@@ -66,13 +68,7 @@ const Button = styled("button", {
 
 ## Documentation
 
-📚 **[Full Documentation →](https://stoop.dolmios.com)**
-
-- [Installation](https://stoop.dolmios.com/installation)
-- [Theme Setup](https://stoop.dolmios.com/theme-setup)
-- [Creating Components](https://stoop.dolmios.com/creating-components)
-- [SSR Guide](https://stoop.dolmios.com/ssr)
-- [API Reference](https://stoop.dolmios.com/api)
+The docs are kept as MDX in [apps/website/app](https://github.com/dolmios/stoop/tree/main/apps/website/app).
 
 For internal architecture details, see [ARCHITECTURE.md](./ARCHITECTURE.md) (developer-only).
 

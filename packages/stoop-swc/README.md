@@ -1,5 +1,12 @@
 # stoop-swc
 
+> **Unfinished experiment.** This was never published and does not work end to end. The rest of this README describes the intended design, not current behaviour.
+>
+> - It does not compile against current `swc_core` (the version is unpinned and there is no lockfile).
+> - The theme is hardcoded. `styled.config.ts` and the plugin options are never read.
+> - Each source file overwrites the same CSS output, so only the last file's styles survive.
+> - The package exports a native `.dylib`, but SWC plugins must be compiled to WebAssembly.
+
 Build-time CSS-in-JS library using Rust SWC plugin. Compiles `styled()` components at build time, generating static CSS files with <2KB runtime.
 
 ## Features

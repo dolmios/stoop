@@ -74,8 +74,6 @@
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
     "kill": "lsof -ti:3000,420 | xargs kill -9 2>/dev/null || true",
     "lint": "eslint . --fix",
-    "publish": "node scripts/publish.js",
-    "publish:stoop-ui": "node scripts/publish-ui.js",
     "tidy": "bun run lint; bun run format",
     "test": "bun --cwd packages/stoop test",
     "test:coverage": "bun --cwd packages/stoop test --coverage",
