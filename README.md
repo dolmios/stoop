@@ -34,18 +34,24 @@ const Button = styled("button", {
 
 ## What's here
 
-| Path                                           | What it is                                                                             |
-| ---------------------------------------------- | -------------------------------------------------------------------------------------- |
-| [`packages/stoop`](./packages/stoop)           | The library. [ARCHITECTURE.md](./packages/stoop/ARCHITECTURE.md) covers the internals. |
-| [`packages/stoop-ui`](./packages/stoop-ui)     | 14 React components with light and dark themes, built on Stoop.                        |
-| [`packages/stoop-swc`](./packages/stoop-swc)   | An unfinished Rust experiment in extracting the CSS at build time.                     |
-| [`packages/benchmarks`](./packages/benchmarks) | Benchmarks and bundle analysis against Stitches.                                       |
-| [`apps/website`](./apps/website)               | The docs site, written in MDX with Next.js.                                            |
-| [`apps/playground`](./apps/playground)         | A Vite playground for the components.                                                  |
+| Path                                           | What it is                                                                                                                |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| [`packages/stoop`](./packages/stoop)           | The library. [ARCHITECTURE.md](./packages/stoop/ARCHITECTURE.md) covers the internals.                                    |
+| [`packages/stoop-ui`](./packages/stoop-ui)     | 14 React components with light and dark themes, built on Stoop.                                                           |
+| [`packages/stoop-swc`](./packages/stoop-swc)   | The first sketch of a Rust compiler. The [`swc` branch](https://github.com/dolmios/stoop/tree/swc) has the later version. |
+| [`packages/benchmarks`](./packages/benchmarks) | Benchmarks and bundle analysis against Stitches.                                                                          |
+| [`apps/website`](./apps/website)               | The docs site, written in MDX with Next.js.                                                                               |
+| [`apps/playground`](./apps/playground)         | A Vite playground for the components.                                                                                     |
 
 ## Why it's retired
 
-Stoop generates its CSS at runtime, as Stitches did. Build-time tools give you the same typed tokens and variants without that runtime cost, and Vanilla Extract is mature and widely used. `stoop-swc` was a start on closing that gap, but finishing it would have meant rebuilding a tool that already exists.
+Stoop generates its CSS at runtime, as Stitches did. Build-time tools give you the same typed tokens and variants without that runtime cost, and Vanilla Extract is mature and widely used. The compiler below was closing that gap, but keeping it going would have meant maintaining a second version of a tool that already exists.
+
+## The build-time version
+
+The [`swc` branch](https://github.com/dolmios/stoop/tree/swc) rebuilds Stoop as a compiler: a Rust SWC plugin that turns `styled` calls into atomic CSS at build time, with integrations for Next.js and Vite. It adds default and compound variants, which the published version lacks. It was never merged or published.
+
+To run its Rust tests, pin `swc_core` to `=57.0.1` in `packages/stoop/Cargo.toml`. The branch leaves the version open, and newer releases have breaking changes.
 
 ## Known issues in 0.6.3
 

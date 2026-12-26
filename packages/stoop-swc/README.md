@@ -1,6 +1,6 @@
 # stoop-swc
 
-> **Unfinished experiment.** This was never published and does not work end to end. The rest of this README describes the intended design, not current behaviour.
+> **Early sketch, superseded.** The [`swc` branch](https://github.com/dolmios/stoop/tree/swc) has a much more complete version of this compiler. The code in this folder was never published and does not work end to end. The rest of this README describes the intended design, not current behaviour.
 >
 > - It does not compile against current `swc_core` (the version is unpinned and there is no lockfile).
 > - The theme is hardcoded. `styled.config.ts` and the plugin options are never read.
